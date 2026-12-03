@@ -1,0 +1,22 @@
+# Data (local, not tracked)
+data/
+
+# Results (local, not tracked)
+results/
+
+# Figure data written by run/plot
+plot/**/data.csv
+plot/_common/pesc_groups.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+**/.DS_Store
